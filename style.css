@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+/* El menú */
+.navbar {
+    display: flex;
+}
+.navbar a {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Colores de las pestañas */
+.inicio { background-color: #e0a96d; }
+.somos { background-color: #ddc5a5; }
+.agregar { background-color: #dfa674; }
+.alta { background-color: #6c8e6d; color: white; }
+.visitanos { background-color: #f1b27a; }
+
+/* El formulario */
+.formulario {
+    background-color: white;
+    width: 350px;
+    padding: 20px;
+    margin-top: 30px;
+    border-left: 4px solid #3498db;
+}
+.formulario label, .formulario input {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Botón a la derecha */
+button {
+    background-color: #2980b9;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    float: right;
+    margin-top: 15px;
+}
